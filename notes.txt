@@ -1,3 +1,0 @@
-jaianmol84_db_user - username
-AIMuPLZi0S3hfcE9 - pass
-mongodb+srv://<db_username>:<db_password>@cluster0.avqkcyy.mongodb.net/
